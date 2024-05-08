@@ -1,6 +1,6 @@
 ~ 24/05/03
- >  3D Modeling - Fusion 360 : Profile Parts ▶ modeling
- >  Deep Learning - Roboflow : white-cane ▶ labeling & learning
+ *   3D Modeling - Fusion 360 : Profile Parts ▶ modeling
+ *   Deep Learning - Roboflow : white-cane ▶ labeling & learning
 
 
 24/05/07 
