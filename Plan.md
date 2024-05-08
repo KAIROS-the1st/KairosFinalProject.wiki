@@ -6,9 +6,9 @@
 24/05/07 
  *  team meeting
  *  Deep Learning - Button (QR : OpenCV scan) ▶ production 
-                   Roboflow : white-cane / elevator (open-close) ▶ labeling & learning
+                    Roboflow : white-cane / elevator (open-close) ▶ labeling & learning
 
 
 24/05/08
- * Deep Learning - PT file : white-cane + elevator ▶ learning
- * Arduino - RC car ▶ production & wifi communication (?) 
+ *  Deep Learning - PT file : white-cane + elevator ▶ learning
+ *  Arduino - RC car ▶ production & wifi communication (?) 
