@@ -4,8 +4,8 @@
 
 
 24/05/07 
- > team meeting
- > Deep Learning - Button (QR : OpenCV scan) ▶ production 
+ >  team meeting
+ >  Deep Learning - Button (QR : OpenCV scan) ▶ production 
                    Roboflow : white-cane / elevator (open-close) ▶ labeling & learning
 
 
