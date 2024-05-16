@@ -34,3 +34,10 @@
  *  3D Modeling - Fusion 360 : My cobot (robot arm) ▶ printing
                     - Fusion 360 : Motor Parts ▶ modeling & printing
  *  PLC - Motor control ▶ simulation & LM assembly
+
+
+24/05/13
+
+24/05/14
+
+24/05/16
